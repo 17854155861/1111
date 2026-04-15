@@ -3,44 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>速创API 点数查询工具</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+  API 点数查询工具</>
+  <样式>
+    * { margin: 0; padding: 0; : border-box; }
 
     body {
-      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
-      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
+      font-family: , '微软雅黑', 无衬线;
+      : 线性渐变(135度, #0f0c29, #302b63, #24243e);
+      最小高度: 100视口高度;
+      : flex;
+      对齐项center;
+      对齐方式: 居中;
+内边距: 20px;
     }
 
-    .container {
-      width: 100%;
-      max-width: 600px;
+.容器 {
+宽度: 100%;
+      最大宽度: 600像素;
     }
 
     /* Logo & Title */
     .header {
-      text-align: center;
-      margin-bottom: 32px;
+文本对齐: 居中;
+下边距: 32像素;
     }
     .header .logo {
-      width: 52px;
-      height: 52px;
-      background: linear-gradient(135deg, #1e78ff, #00c6ff);
-      border-radius: 14px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+宽度：52px；
+      高度: 52像素;
+背景：线性渐变（135度，#1e78ff，#00c6ff）；
+边框半径：14px；
+显示：内联-flex；
+      对齐项: center;
+      对齐内容: center;
       margin-bottom: 14px;
       box-shadow: 0 8px 32px rgba(30,120,255,0.4);
     }
     .header .logo svg { width: 28px; height: 28px; fill: #fff; }
     .header h1 {
-      color: #fff;
+      颜色: #fff;
       font-size: 22px;
       font-weight: 700;
       letter-spacing: 1px;
@@ -51,11 +51,11 @@
       margin-top: 6px;
     }
 
-    /* Card */
+    /* 卡片 */
     .card {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 20px;
+      背景: rgba(255,255,255,0.07);
+      边框: 1px 实线 rgba(255,255,255,0.12);
+      : 20px;
       padding: 32px;
       backdrop-filter: blur(20px);
       box-shadow: 0 20px 60px rgba(0,0,0,0.4);
@@ -63,7 +63,7 @@
     }
 
     .card-title {
-      color: #fff;
+      颜色: #fff;
       font-size: 18px;
       font-weight: 600;
       margin-bottom: 20px;
@@ -75,17 +75,17 @@
       content: '';
       width: 4px;
       height: 20px;
-      background: linear-gradient(135deg, #1e78ff, #00c6ff);
+      背景: 线性渐变(135度, #1e78ff, #00c6ff);
       border-radius: 2px;
     }
 
-    /* Form */
+    /* 表单 */
     .form-group {
-      margin-bottom: 18px;
+      下边距: 18像素;
     }
     .form-group label {
       display: block;
-      color: rgba(255,255,255,0.7);
+      颜色: rgba(255,255,255,0.7);
       font-size: 13px;
       margin-bottom: 8px;
       font-weight: 500;
@@ -98,7 +98,7 @@
       background: rgba(255,255,255,0.08);
       border: 1px solid rgba(255,255,255,0.15);
       border-radius: 12px;
-      color: #fff;
+      颜色: #fff;
       font-size: 15px;
       outline: none;
       transition: all 0.3s;
@@ -109,7 +109,7 @@
     .form-group select:focus,
     .form-group textarea:focus {
       border-color: #1e78ff;
-      background: rgba(30,120,255,0.1);
+      背景: rgba(30,120,255,0.1);
       box-shadow: 0 0 0 3px rgba(30,120,255,0.2);
     }
     .form-group textarea {
@@ -117,11 +117,11 @@
       resize: vertical;
     }
     .form-group select option {
-      background: #302b63;
-      color: #fff;
+      背景: #302b63;
+      颜色: #fff;
     }
 
-    /* File Upload */
+    /* 文件上传 */
     .upload-area {
       border: 2px dashed rgba(255,255,255,0.2);
       border-radius: 12px;
@@ -556,13 +556,13 @@ function showError(msg) {
     el.innerHTML = `
       <div style="text-align: left;">
         <strong>⚠️ 查询失败：服务器访问受限</strong><br><br>
-        原因：PythonAnywhere 免费版无法直接访问速创 API<br><br>
+        原因：PythonAnywhere 免费版无法直接访问 API<br><br>
         解决方案：<br>
         1. 使用本地后端服务（推荐）：<br>
         &nbsp;&nbsp;&nbsp;• 下载 <a href="点数查询服务.py" download style="color: #1e78ff;">点数查询服务.py</a><br>
         &nbsp;&nbsp;&nbsp;• 本地运行：<code style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">python 点数查询服务.py</code><br>
         &nbsp;&nbsp;&nbsp;• 访问：<code style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">http://127.0.0.1:5299</code><br><br>
-        2. 或直接在速创官网查询：<a href="https://api.wuyinkeji.com" target="_blank" style="color: #1e78ff;">api.wuyinkeji.com</a>
+       
       </div>
     `;
   } else {
